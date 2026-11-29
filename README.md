@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 0 | 0 | 2 | 0 | 2 | 0 |
-| 360d | 2025-12-03 | 0 | 4 | 6 | 1 | 5 | 8 |
-| last720d | 2024-12-08 | 0 | 9 | 7 | 6 | 11 | 13 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 0 | 0 | 2 | 0 | 2 | 0 |
+| 360d | 2025-12-04 | 0 | 4 | 6 | 1 | 5 | 8 |
+| last720d | 2024-12-09 | 0 | 9 | 7 | 6 | 11 | 13 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for ttyper lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:33:41Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T09:01:51Z._
