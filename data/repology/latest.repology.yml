@@ -184,6 +184,17 @@
     - max@maxniederman.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: ttyper
+  visiblename: ttyper
+  version: 1.6.0
+  origversion: null
+  status: newest
+  summary: Terminal-based typing test
+  maintainers:
+    - max@maxniederman.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: ttyper
   visiblename: ttyper
@@ -211,17 +222,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: ttyper
-  binname: ttyper
-  visiblename: ttyper
-  version: 1.6.0
-  origversion: 1.6.0-1
-  status: newest
-  summary: Terminal-based typing test
-  licenses:
-    - MIT
 - repo: scoop
   subrepo: main
   binname: ttyper
