@@ -22,6 +22,16 @@ Total: **1,411** lines of code across **8** files in the top 5 languages.
 | Toml | 27 | 0 | 6 | 1 |
 | Markdown | 0 | 178 | 52 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **3.6 / 10**
+
+Lowest-scoring checks:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/max-niederman/ttyper>
@@ -35,7 +45,7 @@ Total: **1,411** lines of code across **8** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,624 · **Forks**: 121 · **Open issues**: 95 · **Contributors**: 44
+- **Stars**: 1,625 · **Forks**: 121 · **Open issues**: 95 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -45,12 +55,12 @@ Total: **1,411** lines of code across **8** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-14 | 0 | 0 | 1 | 0 | 2 | 0 |
-| 360d | 2025-12-16 | 0 | 4 | 4 | 1 | 5 | 8 |
-| last720d | 2024-12-21 | 0 | 9 | 6 | 6 | 11 | 13 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-15 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 360d | 2025-12-17 | 0 | 4 | 4 | 1 | 5 | 8 |
+| last720d | 2024-12-22 | 0 | 9 | 6 | 6 | 11 | 13 |
 
 ## Release assets
 
@@ -87,4 +97,4 @@ Install metadata for ttyper lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:59:08Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:40:36Z._
