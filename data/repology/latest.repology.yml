@@ -215,7 +215,7 @@
     - ttyper-debugsource
   visiblename: ttyper
   version: 1.6.0
-  origversion: 1.6.0-1.8
+  origversion: 1.6.0-1.9
   status: newest
   summary: Terminal-based typing test
   licenses:
